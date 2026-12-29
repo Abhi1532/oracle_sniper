@@ -6,6 +6,7 @@ name: OCI A1 Sniper
 #  - the script redacts OCIDs / IPs / emails from everything it prints
 
 on:
+  workflow_dispatch:
   schedule:
     # Every 15 min, offset from the top of the hour (GitHub delays or drops more runs at :00).
     - cron: "7,22,37,52 * * * *"
